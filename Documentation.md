@@ -8,7 +8,7 @@ Our final project is, simply put, a robot that dispenses different candies. The 
 
 Here is our initial sketch:
 
-<a href="https://drive.google.com/file/d/1DaBEBpRWEuLwTzGrcGKZ1VD0jMTPffNz/view?usp=sharing"><img src="https://drive.google.com/file/d/1DaBEBpRWEuLwTzGrcGKZ1VD0jMTPffNz/view?usp=sharing" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+<a href="https://drive.google.com/drive/u/1/folders/1nya-Zg4lSY22uye8Sc-tEbFvg4z_K6M-"><img src="https://drive.google.com/file/d/1DaBEBpRWEuLwTzGrcGKZ1VD0jMTPffNz/view?usp=sharing" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
 
 
 ### Verplank Diagram

@@ -164,6 +164,8 @@ function driveKey(key) {
 }
 ```
 #### Client-Side (Controller Interface)
+
+##### Client.js
 ```
 // WebSocket connection setup
 var socket = io();
@@ -171,6 +173,54 @@ var socket = io();
 // send out LedOn message over socket
 function move(direction){
   socket.emit('move', direction);
+}
+```
+
+##### Index.html
+```
+<!doctype html>
+<html>
+    <head>
+        <meta charset="utf8"/>
+        <title>Neato Pilot</title>
+        <script src="/socket.io/socket.io.js"></script>
+        <link rel="stylesheet" type="text/css" href="base.css" />
+    </head>
+    <body>
+        <body>
+        <div style="margin: 0 auto; text-align: center;">
+           <button onclick="move('w')">&uarr;</button><br><br>
+	         <button onclick="move('a')">&larr;</button>
+           <button onclick="move('d')">&rarr;</button><br><br>
+           <button onclick="move('s')">&darr;</button>
+           <br>
+           <script src="client.js"></script>
+        </div>
+    </body>
+</html>
+```
+
+##### Base.css
+```
+button{
+	text-align: center;
+	color: white;
+	background-color: #008CBA;
+	border: none;
+	font-size: 48px;
+	padding: 50px 56px;
+	border-radius: 20px;
+	vertical-align: middle;
+	margin-left: 120px;
+	margin-right: 120px;
+	font-weight: bold;
+	transition-duration: 0.4s;
+}
+
+button:hover {
+    background-color: white; /* Green */
+    color: #008CBA;
+    border: 1px solid black;
 }
 ```
 ## Candy Dispenser

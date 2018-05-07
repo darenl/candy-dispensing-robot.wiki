@@ -31,7 +31,7 @@ The candy dispenser is operated by the Arduino and uses button inputs that, when
 ### Final Design
 
 #### Front and back of the stand
-<img src="https://github.com/darenl/node-neato/blob/master/front.jpg"/>
+<img src="https://github.com/darenl/node-neato/blob/master/front.jpg" width=600 height=800/>
 <img src="https://github.com/darenl/node-neato/blob/master/back.jpg"/><br>
 
 The stand was made from cardboard and for the purposes of making the robot taller so that the dispenser would be closer to eye level with users.

@@ -32,13 +32,13 @@ The candy dispenser is operated by the Arduino and uses button inputs that, when
 
 #### Front and back of the stand
 <img src="https://github.com/darenl/node-neato/blob/master/front.jpg" width=300 height=400/>
-<img src="https://github.com/darenl/node-neato/blob/master/back.jpg"/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/back.jpg" width=300 height=400/><br>
 
 The stand was made from cardboard and for the purposes of making the robot taller so that the dispenser would be closer to eye level with users.
 
 #### Neato w/ and w/o stand
-<img src="https://github.com/darenl/node-neato/blob/master/neato.jpg"/>
-<img src="https://github.com/darenl/node-neato/blob/master/neato-w-stand.jpg"/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/neato.jpg" width=300 height=400/>
+<img src="https://github.com/darenl/node-neato/blob/master/neato-w-stand.jpg" width=300 height=400/><br>
 
 The dirt tray bin area in the Neato robot is removable and provides enough space to fit the Raspberry Pi and an external power station. The bottom of the stand also contains an opening so that the Pi and power stations are easily accessible.
 

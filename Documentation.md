@@ -24,8 +24,6 @@ The candy dispenser is operated by the Arduino and uses button inputs that, when
 
 ### Verplank Diagram
 
-### Paper Prototype
-
 ### State Diagram
 
 ## Neato Robot

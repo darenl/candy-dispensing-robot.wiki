@@ -227,12 +227,12 @@ button:hover {
 
 ### Final Design
 
-<img src="https://github.com/darenl/node-neato/blob/master/dispenser.jpg"/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/dispenser.jpg" width=300 height=400/><br>
 
-<img src="https://github.com/darenl/node-neato/blob/master/rotater.jpg"/>
-<img src="https://github.com/darenl/node-neato/blob/master/rotater-within.jpg"/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/rotater.jpg" width=300 height=400/>
+<img src="https://github.com/darenl/node-neato/blob/master/rotater-within.jpg" width=300 height=400/><br>
 
-<img src="https://github.com/darenl/node-neato/blob/master/wall.jpg"/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/wall.jpg" width=300 height=400/><br>
 
 ### Dispenser Code
 

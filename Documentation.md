@@ -6,7 +6,10 @@ Our final project is, simply put, a robot that dispenses different candies. The 
 
 ### Design Point of View
 
-Here is our initial sketch
+Here is our initial sketch:
+
+<a href="https://drive.google.com/file/d/1DaBEBpRWEuLwTzGrcGKZ1VD0jMTPffNz/view?usp=sharing"><img src="https://drive.google.com/file/d/1DaBEBpRWEuLwTzGrcGKZ1VD0jMTPffNz/view?usp=sharing" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." /></a>
+
 
 ### Verplank Diagram
 

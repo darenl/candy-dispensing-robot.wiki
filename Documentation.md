@@ -6,15 +6,17 @@ Our final project is, simply put, a robot that dispenses different candies. The 
 
 ### Design Point of View
 
-Here is our initial sketch:
+#### Here is our initial sketch:
 
 <img src="https://github.com/darenl/node-neato/blob/master/candy-dispenser-design.png"/><br>
 
-Neato Idea:
+#### Neato Idea:
 
 <img src="https://github.com/darenl/node-neato/blob/master/neato-diagram.png"/><br>
 
-Candy Dispenser Idea:
+The Neato robot is controlled via commands sent to it by a Raspberry PI, connected via micro USB. After sshing into the PI, the user can run the Node.js code and provide keyboard inputs (WASD) to control the robot. This code was provided to us by Nik. In addition, the Node.js application contains a web interface that can be accessed via laptop or mobile device to allow the user to control the robot.
+
+#### Candy Dispenser Idea:
 
 <img src="https://github.com/darenl/node-neato/blob/master/dispenser-diagram.png"/>
 

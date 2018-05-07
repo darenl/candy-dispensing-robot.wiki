@@ -8,8 +8,7 @@ Our final project is, simply put, a robot that dispenses different candies. The 
 
 Here is our initial sketch:
 
-<img src="https://drive.google.com/file/d/1DaBEBpRWEuLwTzGrcGKZ1VD0jMTPffNz/view?usp=sharing" style="width: 500px; max-width: 100%; height: auto" title="Click for the larger version." />
-
+https://github.com/darenl/node-neato/blob/master/candy-dispenser-design.png
 
 ### Verplank Diagram
 

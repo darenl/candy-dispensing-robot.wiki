@@ -14,7 +14,7 @@ Our final project is, simply put, a robot that dispenses different candies. The 
 
 <img src="https://github.com/darenl/node-neato/blob/master/neato-diagram.png"/><br>
 
-The Neato robot is controlled via commands sent to it by a Raspberry PI, connected via micro USB. After sshing into the PI, the user can run the Node.js code and provide keyboard inputs (WASD) to control the robot. This code was provided to us by Nik. In addition, the Node.js application contains a web interface that can be accessed via laptop or mobile device to allow the user to control the robot.
+The Neato robot is controlled via commands sent to it by a Raspberry Pi, connected via micro USB. After sshing into the Pi, the user can run the Node.js code and provide keyboard inputs (WASD) to control the robot. This code was provided to us by Nik. In addition, the Node.js application contains a web interface that can be accessed via laptop or mobile device to allow the user to control the robot.
 
 #### Candy Dispenser Idea:
 
@@ -30,9 +30,17 @@ The candy dispenser is operated by the Arduino and uses button inputs that, when
 
 ### Final Design
 
-#### Stand
+#### Front and back of the stand
+<img src="https://github.com/darenl/node-neato/blob/master/front.png"/>
+<img src="https://github.com/darenl/node-neato/blob/master/back.png"/><br>
 
-#### Robot w/ Stand
+The stand was made from cardboard and for the purposes of making the robot taller so that the dispenser would be closer to eye level with users.
+
+#### Neato w/ and w/o stand
+<img src="https://github.com/darenl/node-neato/blob/master/neato.png"/>
+<img src="https://github.com/darenl/node-neato/blob/master/neato-w-stand.png"/><br>
+
+The dirt tray bin area in the Neato robot is removable and provides enough space to fit the Raspberry Pi and an external power station. The bottom of the stand also contains an opening so that the Pi and power stations are easily accessible.
 
 ### Neato Code
 

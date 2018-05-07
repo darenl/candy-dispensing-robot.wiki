@@ -38,7 +38,7 @@ The candy dispenser is operated by the Arduino and uses button inputs that, when
 
 ## Candy Dispenser
 
-## Final Design
+### Final Design
 
 ### Dispenser Code
 

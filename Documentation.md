@@ -18,7 +18,9 @@ The Neato robot is controlled via commands sent to it by a Raspberry PI, connect
 
 #### Candy Dispenser Idea:
 
-<img src="https://github.com/darenl/node-neato/blob/master/dispenser-diagram.png"/>
+<img src="https://github.com/darenl/node-neato/blob/master/dispenser-diagram.png"/><br>
+
+The candy dispenser is operated by the Arduino and uses button inputs that, when pushed, will cause a servo to rotate, releasing candy into an open space.
 
 ### Verplank Diagram
 

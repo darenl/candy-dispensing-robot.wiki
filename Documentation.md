@@ -43,7 +43,9 @@ The stand was made from cardboard and for the purposes of making the robot talle
 The dirt tray bin area in the Neato robot is removable and provides enough space to fit the Raspberry Pi and an external power station. The bottom of the stand also contains an opening so that the Pi and power stations are easily accessible.
 
 ### Neato Code
-`
+
+#### Server-side code (Connection to Neato robot)
+```
 var SerialPort = require("serialport");
 var keypress = require('keypress');
 var express = require('express');
@@ -160,7 +162,7 @@ function driveKey(key) {
 
   }
 }
-`
+```
 ## Candy Dispenser
 
 ### Final Design

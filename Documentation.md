@@ -163,6 +163,16 @@ function driveKey(key) {
   }
 }
 ```
+#### Client-Side (Controller Interface)
+```
+// WebSocket connection setup
+var socket = io();
+
+// send out LedOn message over socket
+function move(direction){
+  socket.emit('move', direction);
+}
+```
 ## Candy Dispenser
 
 ### Final Design

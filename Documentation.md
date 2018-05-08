@@ -230,12 +230,18 @@ button:hover {
 #### Dispenser
 <img src="https://github.com/darenl/node-neato/blob/master/dispenser.jpg" width=300 height=400/><br>
 
+Following our original design, the dispenser is divided into 3 separate compartments, each with a small breadboard connected to a button, and servo & rotater. There is also a small opening underneath each compartment from which the candy will drop when the rotater lines up with it.
+
 #### Rotater
 <img src="https://github.com/darenl/node-neato/blob/master/rotater.jpg" width=300 height=400/>
 <img src="https://github.com/darenl/node-neato/blob/master/rotater-within.jpg" width=300 height=400/><br>
 
+Circular rotaters were cut out via laser cutter and attached to the servos. When the button is pressed the servo would rotate and candy would be collected in the open spot of the rotater and dropped down through the opening in the compartment.
+
 #### Wall
 <img src="https://github.com/darenl/node-neato/blob/master/wall.jpg" width=300 height=400/><br>
+
+In order to separate the rotater and the opening from the candy, we also cut out dividers or walls that would keep these parts separate.
 
 ### Dispenser Code
 

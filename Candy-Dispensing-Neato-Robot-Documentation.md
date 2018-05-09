@@ -315,5 +315,9 @@ void turn(int pos, Servo myservo){
 ```
 ## Final
 
+### Final Design
+
+<img src="https://github.com/darenl/node-neato/blob/master/final-dispenser.jpg" width=300 height=400/><br>
+
 ### Video
 

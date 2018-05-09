@@ -45,7 +45,7 @@ The dirt tray bin area in the Neato robot is removable and provides enough space
 ### Neato Code
 
 #### Server-side code (Connection to Neato robot)
-##### Provided by Nik
+##### (Provided by Nik)
 ```
 var SerialPort = require("serialport");
 var keypress = require('keypress');

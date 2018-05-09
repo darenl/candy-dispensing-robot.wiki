@@ -1,4 +1,4 @@
-**Hathaitorn Rojnirun (hr346) and Daren Liu (drl232)**
+**By: Hathaitorn Rojnirun (hr346) and Daren Liu (drl232)**
 
 ## Background
 

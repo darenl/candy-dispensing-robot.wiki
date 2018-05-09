@@ -1,4 +1,3 @@
-# Candy Dispensing Neato Robot
 **Hathaitorn Rojnirun (hr346) and Daren Liu (drl232)**
 
 ## Background

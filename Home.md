@@ -1,1 +1,1 @@
-Welcome to the node-neato wiki!
+Candy dispensing robot - IDD final project

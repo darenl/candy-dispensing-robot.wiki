@@ -1,5 +1,18 @@
 **By: Hathaitorn Rojnirun (hr346) and Daren Liu (drl232)**
 
+## Finished Product
+
+### Final Design
+
+<img src="https://github.com/darenl/node-neato/blob/master/images/final-dispenser.jpg" width=300 height=400/>
+<img src="https://github.com/darenl/candy-dispensing-robot/blob/master/images/final.png" width=140 height=400/><br>
+
+### Video
+
+Candy Dispensing Robot: [Link](https://drive.google.com/file/d/1j0abdHWvuZ-SIGjCflswKtyhdRG3Yqzm/view?usp=sharing)
+
+Inside Mechanism: [Link](https://drive.google.com/file/d/12Op1PEqZlEchBvU71jgIjS7_G3bK80Bs/view?usp=sharing)
+
 ## Background
 
 Our final project is, simply put, a robot that dispenses different candies. The Neato robot and initial code is provided to us by Nik while the candy dispenser was designed and built by us.
@@ -318,11 +331,4 @@ void turn(int pos, Servo myservo){
   }
 }
 ```
-## Final
-
-### Final Design
-
-<img src="https://github.com/darenl/node-neato/blob/master/images/final-dispenser.jpg" width=300 height=400/><br>
-
-### Video
 

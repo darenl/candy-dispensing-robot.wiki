@@ -8,23 +8,25 @@ Our final project is, simply put, a robot that dispenses different candies. The 
 
 #### Here is our initial sketch:
 
-<img src="https://github.com/darenl/node-neato/blob/master/images/candy-dispenser-design.png"/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/candy-dispenser-design.png" width=490 height=300 /><br>
 
 #### Neato Idea:
 
-<img src="https://github.com/darenl/node-neato/blob/master/images/neato-diagram.png"/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/neato-diagram.png" width=488 height=250 /><br>
 
 The Neato robot is controlled via commands sent to it by a Raspberry Pi, connected via micro USB. After sshing into the Pi, the user can run the Node.js code and provide keyboard inputs (WASD) to control the robot. This code was provided to us by Nik. In addition, the Node.js application contains a web interface that can be accessed via laptop or mobile device to allow the user to control the robot.
 
 #### Candy Dispenser Idea:
 
-<img src="https://github.com/darenl/node-neato/blob/master/images/dispenser-diagram.png"/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/dispenser-diagram.png" width=600 height=295 /><br>
 
 The candy dispenser is operated by the Arduino and uses button inputs that, when pushed, will cause a servo to rotate, releasing candy into an open space. There are 3 separate compartments for 3 different types of candies, each one having a button input and servo.
 
 ### Verplank Diagram
+<img src="https://github.com/darenl/candy-dispensing-robot/blob/master/images/Verplank_Diagram.jpg" width=700 height=534/>
 
 ### State Diagram
+<img src="https://github.com/darenl/candy-dispensing-robot/blob/master/images/State_Diagram.png" width=700 height=334/>
 
 ## Neato Robot
 

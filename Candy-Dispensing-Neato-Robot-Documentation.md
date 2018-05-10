@@ -8,17 +8,17 @@ Our final project is, simply put, a robot that dispenses different candies. The 
 
 #### Here is our initial sketch:
 
-<img src="https://github.com/darenl/node-neato/blob/master/candy-dispenser-design.png"/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/candy-dispenser-design.png"/><br>
 
 #### Neato Idea:
 
-<img src="https://github.com/darenl/node-neato/blob/master/neato-diagram.png"/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/neato-diagram.png"/><br>
 
 The Neato robot is controlled via commands sent to it by a Raspberry Pi, connected via micro USB. After sshing into the Pi, the user can run the Node.js code and provide keyboard inputs (WASD) to control the robot. This code was provided to us by Nik. In addition, the Node.js application contains a web interface that can be accessed via laptop or mobile device to allow the user to control the robot.
 
 #### Candy Dispenser Idea:
 
-<img src="https://github.com/darenl/node-neato/blob/master/dispenser-diagram.png"/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/dispenser-diagram.png"/><br>
 
 The candy dispenser is operated by the Arduino and uses button inputs that, when pushed, will cause a servo to rotate, releasing candy into an open space. There are 3 separate compartments for 3 different types of candies, each one having a button input and servo.
 
@@ -31,14 +31,14 @@ The candy dispenser is operated by the Arduino and uses button inputs that, when
 ### Final Design
 
 #### Front and back of the stand
-<img src="https://github.com/darenl/node-neato/blob/master/front.jpg" width=300 height=400/>
-<img src="https://github.com/darenl/node-neato/blob/master/back.jpg" width=300 height=400/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/front.jpg" width=300 height=400/>
+<img src="https://github.com/darenl/node-neato/blob/master/images/back.jpg" width=300 height=400/><br>
 
 The stand was made from cardboard and for the purposes of making the robot taller so that the dispenser would be closer to eye level with users.
 
 #### Neato w/ and w/o stand
-<img src="https://github.com/darenl/node-neato/blob/master/neato.jpg" width=300 height=400/>
-<img src="https://github.com/darenl/node-neato/blob/master/neato-w-stand.jpg" width=300 height=400/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/neato.jpg" width=300 height=400/>
+<img src="https://github.com/darenl/node-neato/blob/master/images/neato-w-stand.jpg" width=300 height=400/><br>
 
 The dirt tray bin area in the Neato robot is removable and provides enough space to fit the Raspberry Pi and an external power station. The bottom of the stand also contains an opening so that the Pi and power stations are easily accessible.
 
@@ -229,18 +229,18 @@ button:hover {
 ### Final Design
 
 #### Dispenser
-<img src="https://github.com/darenl/node-neato/blob/master/dispenser.jpg" width=300 height=400/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/dispenser.jpg" width=300 height=400/><br>
 
 Following our original design, the dispenser is divided into 3 separate compartments, each with a small breadboard connected to a button, and servo & rotater. There is also a small opening underneath each compartment from which the candy will drop when the rotater lines up with it.
 
 #### Rotater
-<img src="https://github.com/darenl/node-neato/blob/master/rotater.jpg" width=300 height=400/>
-<img src="https://github.com/darenl/node-neato/blob/master/rotater-within.jpg" width=300 height=400/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/rotater.jpg" width=300 height=400/>
+<img src="https://github.com/darenl/node-neato/blob/master/images/rotater-within.jpg" width=300 height=400/><br>
 
 Circular rotaters were cut out via laser cutter and attached to the servos. When the button is pressed the servo would rotate and candy would be collected in the open spot of the rotater and dropped down through the opening in the compartment.
 
 #### Wall
-<img src="https://github.com/darenl/node-neato/blob/master/wall.jpg" width=300 height=400/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/wall.jpg" width=300 height=400/><br>
 
 In order to separate the rotater and the opening from the candy, we also cut out dividers or walls that would keep these parts separate.
 
@@ -317,7 +317,7 @@ void turn(int pos, Servo myservo){
 
 ### Final Design
 
-<img src="https://github.com/darenl/node-neato/blob/master/final-dispenser.jpg" width=300 height=400/><br>
+<img src="https://github.com/darenl/node-neato/blob/master/images/final-dispenser.jpg" width=300 height=400/><br>
 
 ### Video
 

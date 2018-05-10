@@ -246,6 +246,9 @@ Circular rotaters were cut out via laser cutter and attached to the servos. When
 
 In order to separate the rotater and the opening from the candy, we also cut out dividers or walls that would keep these parts separate.
 
+### Arduino
+<img src="https://github.com/darenl/candy-dispensing-robot/blob/master/images/circuit.jpg" width=300 height=400/><br>
+
 ### Dispenser Code
 ```
 #include <Servo.h>
